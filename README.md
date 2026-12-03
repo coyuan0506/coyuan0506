@@ -6,8 +6,8 @@ Designer who builds. I design interactions for AI products and small screens, th
 
 | | |
 |---|---|
-| <img src="https://raw.githubusercontent.com/coyuan0506/one-tiny-screen/main/qq-candy/demo.gif" width="240"> | <img src="https://raw.githubusercontent.com/coyuan0506/one-tiny-screen/main/flooded-subway/demo.gif" width="240"> |
-| **QQ Candy** · press a gummy bear, it melts back into fruit | **Flooded Subway** · open the doors, the carriage fills with water and flowers |
+| <img src="https://raw.githubusercontent.com/coyuan0506/one-tiny-screen/main/qq-candy/demo.gif" width="240"> | <img src="https://raw.githubusercontent.com/coyuan0506/one-tiny-screen/main/blooming-subway/demo.gif" width="240"> |
+| **QQ Candy** · press a gummy bear, it melts back into fruit | **Blooming Subway** · open the doors, the carriage blooms with water and flowers |
 
 - 🖥 **[one-tiny-screen](https://github.com/coyuan0506/one-tiny-screen)** — one 4-inch ESP32 screen, one small idea at a time
 - 🌐 Portfolio: [congruiyuan.com](https://congruiyuan.com)
