@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Congrui (coyuan) 👋
 
-<!--
-**coyuan0506/coyuan0506** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Designer who builds. I design interactions for AI products and small screens, then make them run — in code, on boards, in 3D-printed shells.
 
-Here are some ideas to get you started:
+做交互设计，从想法到落地：AI 产品、小屏幕、实体交互。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/coyuan0506/one-tiny-screen/main/qq-candy/demo.gif" width="240"> | <img src="https://raw.githubusercontent.com/coyuan0506/one-tiny-screen/main/flooded-subway/demo.gif" width="240"> |
+| **QQ Candy** · press a gummy bear, it melts back into fruit | **Flooded Subway** · open the doors, the carriage fills with water and flowers |
+
+- 🖥 **[one-tiny-screen](https://github.com/coyuan0506/one-tiny-screen)** — one 4-inch ESP32 screen, one small idea at a time
+- 🌐 Portfolio: [congruiyuan.com](https://congruiyuan.com)
+- 📕 小红书 @coyuan
+
+Tools I reach for: Figma · SwiftUI · React · Python · ESP-IDF · Blender · TouchDesigner · p5.js · Claude
