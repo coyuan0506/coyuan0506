@@ -1,4 +1,4 @@
-# Hi, I'm Congrui (coyuan) 👋
+# Hi, I'm coyuan 👋
 
 Designer who builds. I design interactions for AI products and small screens, then make them run — in code, on boards, in 3D-printed shells.
 
@@ -14,7 +14,6 @@ Designer who builds. I design interactions for AI products and small screens, th
 | **Road Sign** · press a key, spin a random "NO WORK" sign | **Black 8** · a pool-ball watch face that pots the current hour |
 
 - 🖥 **[one-tiny-screen](https://github.com/coyuan0506/one-tiny-screen)** — tiny ESP32 screens, one small idea at a time
-- 🌐 Portfolio: [congruiyuan.com](https://congruiyuan.com)
 - 📕 小红书 @coyuan
 
 Tools I reach for: Figma · SwiftUI · React · Python · ESP-IDF · Blender · TouchDesigner · p5.js · Claude
