@@ -10,6 +10,8 @@ Designer who builds. I design interactions for AI products and small screens, th
 | **QQ Candy** · press a gummy bear, it melts back into fruit | **Blooming Subway** · open the doors, the carriage blooms with water and flowers |
 | <img src="https://raw.githubusercontent.com/coyuan0506/one-tiny-screen/main/finger-pottery/demo.gif" width="240"> | <img src="https://raw.githubusercontent.com/coyuan0506/one-tiny-screen/main/cyber-spinner/demo.gif" width="240"> |
 | **Finger Pottery** · throw, paint, glaze and fire a pot with your fingers | **Cyber Spinner** · a fidget spinner on a round watch screen |
+| <img src="https://raw.githubusercontent.com/coyuan0506/one-tiny-screen/main/road-sign/demo.gif" width="240"> | <img src="https://raw.githubusercontent.com/coyuan0506/one-tiny-screen/main/black-8/demo.gif" width="240"> |
+| **Road Sign** · press a key, spin a random "NO WORK" sign | **Black 8** · a pool-ball watch face that pots the current hour |
 
 - 🖥 **[one-tiny-screen](https://github.com/coyuan0506/one-tiny-screen)** — tiny ESP32 screens, one small idea at a time
 - 🌐 Portfolio: [congruiyuan.com](https://congruiyuan.com)
